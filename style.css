@@ -145,7 +145,7 @@ nav {
 .header__content > div {
   max-width: 500px;
   padding: 4rem 1rem;
-  background-color: rgba(221, 183, 14, 0.5);
+  background-color: rgba(14, 221, 204, 0.5);
   backdrop-filter: blur(10px);
 }
 
